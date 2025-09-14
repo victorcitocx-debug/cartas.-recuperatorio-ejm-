@@ -1,0 +1,93 @@
+/* Estilos por defecto (para escritorio y dispositivos grandes) */
+.book-container {
+    position: relative;
+    width: 600px; /* Ancho fijo para pantallas grandes */
+    height: 400px;
+    perspective: 1200px;
+}
+
+.page {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f0f0f0;
+    display: none;
+    padding: 20px;
+    box-sizing: border-box;
+    transition: transform 1s ease-in-out;
+    transform-origin: left;
+}
+
+.page.active {
+    display: block;
+}
+
+.page h1, .page h2, .page p {
+    text-align: center; /* Centra el texto también */
+    margin-bottom: 10px; /* Un poco de espacio debajo del texto */
+}
+
+
+/* --- Estilos para centrar y redondear las imágenes --- */
+.page-image {
+    /* Mantiene la imagen dentro de la página */
+    max-width: 90%;
+    height: auto;
+    
+    /* Centra la imagen horizontalmente */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    
+    /* Añade espacio vertical para que no esté pegada al texto */
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    /* Aplica los bordes redondeados y una sombra */
+    border-radius: 15px; /* Ajusta el valor para más o menos redondeo */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Media Query para dispositivos pequeños (teléfonos) --- */
+@media (max-width: 768px) {
+    .book-container {
+        /* Se adapta al 90% del ancho de la pantalla */
+        width: 90vw; 
+        /* Se ajusta la altura proporcionalmente para mantener la relación de aspecto */
+        height: calc(90vw * (400 / 600)); 
+        /* El 'perspective' debe ser menor para que el efecto 3D funcione bien en pantallas pequeñas */
+        perspective: 800px; 
+    }
+
+    .page {
+        /* Reduce el padding para que el contenido no se vea tan apretado */
+        padding: 10px; 
+    }
+}
+
+/* --- Media Query para dispositivos pequeños --- */
+@media (max-width: 768px) {
+    .book-container {
+        width: 90vw;
+        height: calc(90vw * (600 / 600)); /* Ajusta la relación de aspecto si cambias la altura base */
+        perspective: 800px;
+    }
+
+    .page {
+        padding: 10px;
+        /* Si usas flexbox, puedes ajustar el justify-content aquí si es necesario */
+    }
+
+    .page h1, .page h2, .page p {
+        margin-bottom: 5px;
+    }
+
+    .page-image {
+        max-width: 95%;
+        margin-top: 5px;
+        margin-bottom: 5px;
+        border-radius: 10px;
+    }
+}

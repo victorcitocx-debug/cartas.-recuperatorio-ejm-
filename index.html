@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Libro con Audio por Página</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="book-container">
+        <div id="page-0" class="page active">
+            <h1>Guia para jugar : Cartas </h1>
+            <p>Haz clic para Ver las instrucciones.</p>
+            <img src="img/postal4.png" alt="Imagen de portada libro" class="page-image">
+        </div>
+        <div id="page-1" class="page hidden">
+            <h2>Página 2: Capítulo 1</h2>
+            <p>Personaje: gerrero principal1.</p>
+            <img src="img/postal1.png" alt="Ilustracion del capitulo 1" class="page-image">
+        </div>
+        <div id="page-2" class="page hidden">
+            <h2>Página 2: Capítulo 1</h2>
+            <p>Personaje:Mago principal 2.</p>
+            <img src="img/postal2.png" alt="Ilustracion del capitulo 1" class="page-image" >
+        </div>
+        <div id="page-3" class="page hidden">
+            <h2>Página 3: Capítulo 2</h2>
+            <p>personaje :tanque principal 3.</p>
+            <img src="img/postal3.png" alt="Ilustracion del capitulo 2" class="page-image">
+        </div>
+    </div>
+    
+    <audio id="background-music" src="sonido/audio4.mp3" loop></audio>
+    <audio id="audio-page-1" src="sonido/audio2.mp3"></audio>
+    <audio id="audio-page-2" src="sonido/audio2.mp3"></audio>
+    <audio id="audio-page-3" src="sonido/audio2.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
